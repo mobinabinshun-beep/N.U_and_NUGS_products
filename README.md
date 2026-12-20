@@ -62,3 +62,10 @@
 - [NUGS Map — routing ماشین‌خوان](https://github.com/mobinabinshun-beep/NU-Game-Studio-s-representative-repository-NUGS.Map-/blob/main/routes/MAYA-NUGS-OPERATIONAL-ROUTING-v1.json) — مسیر کامل از brief تا evidence و نمایهٔ محصول.
 
 برای هر بازی/داستان/کمیک/ویدیو، این نمایه فقط شناسه، مالک بخش، نوع رسانه، lifecycle و ارجاع‌ها را ثبت می‌کند. فایل‌های محتوا و assetها در مخازن canonical مربوط باقی می‌مانند. ثبت محصول تا زمانی که مالک، منبع، وضعیت QA و approval ثبت نشده باشد به‌عنوان RELEASED یا APPROVED نمایش داده نمی‌شود.
+
+
+## Routing جاری تولید محصول
+- [قرارداد گردش‌کار MAYA v2](https://github.com/mobinabinshun-beep/NU-Game-Studio-s-representative-repository-NUGS.Map-/blob/main/governance/MAYA-NUGS-OPERATIONAL-WORKFLOW-002-fa.md)
+- [Routing ماشین‌خوان v2](https://github.com/mobinabinshun-beep/NU-Game-Studio-s-representative-repository-NUGS.Map-/blob/main/routes/MAYA-NUGS-OPERATIONAL-ROUTING-v2.json)
+
+نمایهٔ محصول پس از وجود شناسه، مالک، منبع canonical، QA و approval به‌روزرسانی می‌شود. برای بازی، داستان، کمیک و ویدیو، این مخزن فقط index است؛ تولید و runtime در مخازن تخصصی باقی می‌ماند. وضعیت نقش این مخزن همچنان PROVISIONAL است.
