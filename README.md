@@ -53,3 +53,12 @@
 ## وضعیت فعلی
 
 در زمان تعیین این نقش، محتوای مخزن فقط عنوان اولیهٔ README بوده است. بنابراین نقش بالا بر اساس نام مخزن و هدف اعلام‌شده پیشنهاد شده و **برای تبدیل‌شدن به نقش CONFIRMED، به بازبینی و تأیید مالک و تعریف schema/ساختار کاتالوگ نیاز دارد**.
+
+
+## ارتباط با زنجیرهٔ MAYA در NUGS
+- [MAYA.NUGS-M.N](https://github.com/mobinabinshun-beep/Maya_Agent_MAYA.NUGS-M.N-_NUGS) — مالک brief-to-mission، هماهنگی و یکپارچه‌سازی خروجی‌های NUGS.
+- [Agents_NUGS](https://github.com/mobinabinshun-beep/Agents_NUGS) — رجیستر عامل‌های تولید/تحلیل/QA و قرارداد handoff.
+- [AIs_NUGS](https://github.com/mobinabinshun-beep/AIs_NUGS) — کاتالوگ مدل‌هایی که عامل‌ها بر اساس capability انتخاب می‌کنند.
+- [NUGS Map — routing ماشین‌خوان](https://github.com/mobinabinshun-beep/NU-Game-Studio-s-representative-repository-NUGS.Map-/blob/main/routes/MAYA-NUGS-OPERATIONAL-ROUTING-v1.json) — مسیر کامل از brief تا evidence و نمایهٔ محصول.
+
+برای هر بازی/داستان/کمیک/ویدیو، این نمایه فقط شناسه، مالک بخش، نوع رسانه، lifecycle و ارجاع‌ها را ثبت می‌کند. فایل‌های محتوا و assetها در مخازن canonical مربوط باقی می‌مانند. ثبت محصول تا زمانی که مالک، منبع، وضعیت QA و approval ثبت نشده باشد به‌عنوان RELEASED یا APPROVED نمایش داده نمی‌شود.
